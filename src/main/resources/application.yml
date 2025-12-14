@@ -1,0 +1,12 @@
+server:
+  port: 8093
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5435/professionals_db
+    username: professionals_user
+    password: secret
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
